@@ -1,0 +1,12 @@
+{
+  "name": "toketter-origin",
+  "version": "1.0.0",
+  "description": "Read the current approved version of a Toketter Origin repository.",
+  "author": {
+    "name": "Toketter",
+    "url": "https://app.toketter.com/origin"
+  },
+  "homepage": "https://app.toketter.com/origin",
+  "privacyPolicyUrl": "https://app.toketter.com/privacy",
+  "icon": "./assets/icon.png"
+}

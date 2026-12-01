@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "toketter-origin": {
+      "type": "http",
+      "url": "https://api.toketter.com/origin/mcp",
+      "oauth": {
+        "scopes": "origin:approved:read"
+      }
+    }
+  }
+}

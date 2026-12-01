@@ -1,0 +1,15 @@
+{
+  "name": "toketter",
+  "owner": {
+    "name": "Toketter"
+  },
+  "description": "Plugins de Toketter",
+  "plugins": [
+    {
+      "name": "toketter-origin",
+      "source": "./plugins/toketter-origin",
+      "description": "Consulta la versión aprobada de un repositorio de Origin.",
+      "version": "1.0.0"
+    }
+  ]
+}
