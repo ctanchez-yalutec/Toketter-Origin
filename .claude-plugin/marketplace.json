@@ -3,13 +3,14 @@
   "owner": {
     "name": "Toketter"
   },
-  "description": "Plugins de Toketter",
+  "description": "Catálogo de Toketter para Claude Code",
   "plugins": [
     {
       "name": "toketter-origin",
+      "displayName": "Toketter",
       "source": "./plugins/toketter-origin",
       "description": "Consulta la versión aprobada de un repositorio de Origin.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }

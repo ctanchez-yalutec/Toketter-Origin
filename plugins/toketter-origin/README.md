@@ -1,4 +1,4 @@
-# Toketter Origin
+# Toketter
 
 Comparte en Claude Code el enlace al canal aprobado de tu repositorio en Origin. Cuando Claude te pida conectar Toketter, inicia sesión en el navegador que abra el cliente.
 
