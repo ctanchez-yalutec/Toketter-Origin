@@ -10,7 +10,7 @@
       "displayName": "Toketter",
       "source": "./plugins/toketter-origin",
       "description": "Consulta la versión aprobada de un repositorio de Origin.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }

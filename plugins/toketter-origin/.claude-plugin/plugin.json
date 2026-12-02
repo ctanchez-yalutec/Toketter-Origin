@@ -1,7 +1,7 @@
 {
   "name": "toketter-origin",
   "displayName": "Toketter",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Read the current approved version of a repository in Toketter’s Origin module.",
   "author": {
     "name": "Toketter",
